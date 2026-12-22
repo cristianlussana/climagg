@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "climagg"
+dynamic = ["version"]
+description = "Monthly aggregation and climate indices (ECA&D/ETCCDI) from daily values, shared by model and station datasets"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "GPL-3.0-or-later"}
+authors = [{name = "Cristian Lussana"}]
+dependencies = ["numpy>=1.21"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+xclim = ["xclim", "xarray", "pandas"]   # only for the cross-check in tests/test_xclim.py
+
+[tool.setuptools]
+packages = ["climagg"]
+
+[tool.setuptools.dynamic]
+version = {attr = "climagg.__version__"}
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
