@@ -1,8 +1,43 @@
+# Python
 __pycache__/
-*.pyc
-*.egg-info/
+*.py[cod]
+*.so
+
+# packaging
 build/
 dist/
-.pytest_cache/
+*.egg-info/
+.eggs/
+wheels/
+
+# environments
 .venv/
+venv/
+env/
+.python-version
+
+# tests and tools
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# editors and OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+
+# patches delivered by Claude (applied with git am)
 *.patch
+
+# data and scratch: never commit data files
+*.nc
+*.zarr/
+*.log
